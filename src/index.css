@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #1A0708;
+  --color-wine: #270B0F;
+  --color-oxblood: #451517;
+  --color-burgundy: #5A121A;
+  --color-cream: #F1E9DF;
+  --color-cream-muted: #D8CBBB;
+  --color-ink-muted: #4A2B2E;
+  --color-gold: #BFA062;
+  --color-gold-soft: #D4BA82;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Jost", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-dark: #1A0708;
+  --surface-wine: #270B0F;
+  --surface-oxblood: #451517;
+  --surface-burgundy: #5A121A;
+  --surface-cream: #F1E9DF;
+  --accent-gold: #BFA062;
+}
+
+html {
+  background-color: #1A0708;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+body {
+  background-color: #1A0708;
+  color: #F1E9DF;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  margin: 0;
+}
+
+/* Smooth Lenis compatibility */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Arch frame silhouettes */
+.arch-frame {
+  border-radius: 9999px 9999px 10px 10px;
+}
+
+.arch-frame-soft {
+  border-radius: 9999px 9999px 4px 4px;
+}
+
+/* Subtle editorial paper / velvet grain */
+.editorial-grain {
+  background-image: radial-gradient(rgba(241, 233, 223, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.editorial-grain-dark {
+  background-image: radial-gradient(rgba(26, 7, 8, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Subtle custom focus rings */
+:focus-visible {
+  outline: 1.5px solid #BFA062;
+  outline-offset: 3px;
+}
+
+.cream-section :focus-visible {
+  outline: 1.5px solid #451517;
+  outline-offset: 3px;
+}
+
+/* Editorial book 3D utilities */
+.book-stage {
+  perspective: 1800px;
+}
+
+.book-cover-3d {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.book-cover-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.book-cover-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg);
+}
+
+/* Scrollbar styling for modals and page */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A0708;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5A121A;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BFA062;
+}
+
+/* Modal inner scrollbar */
+.modal-scroll::-webkit-scrollbar-track {
+  background: #270B0F;
+}
+
+@media (pointer: fine) {
+  .has-custom-cursor,
+  .has-custom-cursor a,
+  .has-custom-cursor button,
+  .has-custom-cursor input,
+  .has-custom-cursor textarea,
+  .has-custom-cursor select {
+    cursor: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
