@@ -1,22 +1,24 @@
 // All text, links, and image paths for Aanya Sharma's portfolio live in this single file.
 // Replace image paths with your own photography inside /src/assets/images/.
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const IMAGES = {
-  heroPortrait: '/src/assets/images/hero_aanya_portrait_1798122623822.jpg',
-  educationStudy: '/src/assets/images/education_arch_study_1798122624311.jpg',
-  experienceStudio: '/src/assets/images/experience_studio_tech_1798122625164.jpg',
-  projectOne: '/src/assets/images/project_editorial_one_1798122623838.jpg',
-  projectTwo: '/src/assets/images/project_editorial_two_1798122625084.jpg',
-  researchJournal: '/src/assets/images/research_journal_scene_1798122622123.jpg',
-  livingRoomWall: '/src/assets/images/living_room_wall_1798128278067.jpg',
+  heroPortrait: `${BASE_URL}src/assets/images/hero_aanya_portrait_1798122623822.jpg`,
+  educationStudy: `${BASE_URL}src/assets/images/education_arch_study_1798122624311.jpg`,
+  experienceStudio: `${BASE_URL}src/assets/images/experience_studio_tech_1798122625164.jpg`,
+  projectOne: `${BASE_URL}src/assets/images/project_editorial_one_1798122623838.jpg`,
+  projectTwo: `${BASE_URL}src/assets/images/project_editorial_two_1798122625084.jpg`,
+  researchJournal: `${BASE_URL}src/assets/images/research_journal_scene_1798122622123.jpg`,
+  livingRoomWall: `${BASE_URL}src/assets/images/living_room_wall_1798128278067.jpg`,
 };
 
 export const PROFILE = {
-  initials: 'AS',
-  name: 'Aanya Sharma',
-  firstName: 'Aanya',
+  initials: 'JS',
+  name: 'Jahnvee Sharma',
+  firstName: 'Jahnvee',
   lastName: 'Sharma',
-  role: 'Computer Science Student',
+  role: 'Artificial Intelligence & Data Science Student',
   tagline: 'Systems, Interfaces & Applied Research',
   location: 'Mumbai, India',
   email: 'aanya@example.com',
